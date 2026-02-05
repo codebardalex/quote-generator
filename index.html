@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Inspiration | Quote Generator by CodeBardAlex</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Daily Inspiration</h1>
+            <p class="subtitle">A Quote Generator by <a href="https://github.com/codebardalex" target="_blank">CodeBardAlex</a></p>
+        </header>
+
+        <main>
+            <div class="quote-card" id="quoteCard">
+                <div class="quote-icon">"</div>
+                <blockquote id="quoteText">
+                    Click the button below to get your daily dose of inspiration!
+                </blockquote>
+                <cite id="quoteAuthor">— Your journey awaits</cite>
+            </div>
+
+            <div class="controls">
+                <button id="newQuoteBtn" class="btn primary">
+                    <span class="btn-icon">🎲</span>
+                    New Quote
+                </button>
+                <button id="copyBtn" class="btn secondary">
+                    <span class="btn-icon">📋</span>
+                    Copy
+                </button>
+                <button id="tweetBtn" class="btn twitter">
+                    <span class="btn-icon">🐦</span>
+                    Tweet
+                </button>
+            </div>
+
+            <div class="category-filter">
+                <label for="categorySelect">Filter by category:</label>
+                <select id="categorySelect">
+                    <option value="all">All Categories</option>
+                    <option value="motivation">Motivation</option>
+                    <option value="wisdom">Wisdom</option>
+                    <option value="creativity">Creativity</option>
+                    <option value="programming">Programming</option>
+                    <option value="life">Life</option>
+                </select>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with 💜 as a learning project</p>
+            <p class="learning-note">
+                <strong>What I learned:</strong> DOM manipulation, event listeners, arrays, and random selection in JavaScript!
+            </p>
+            <div class="footer-links">
+                <a href="https://github.com/codebardalex/quote-generator" target="_blank">View Source</a>
+                <span>|</span>
+                <a href="https://codebardalex.github.io" target="_blank">Portfolio</a>
+            </div>
+        </footer>
+    </div>
+
+    <div id="toast" class="toast">Quote copied to clipboard!</div>
+
+    <script src="quotes.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
